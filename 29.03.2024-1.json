@@ -1,0 +1,25 @@
+{
+    "name": "Dana Hale",
+    "age": 82,
+    "address": {
+        "street": "Camacho Mall",
+        "city": "Kennethville",
+        "state": "Alabama",
+        "zip": "03474"
+    },
+    "contact": {
+        "phone": "4444850339",
+        "servicePhone": "800836037"
+    },
+    "birthday": "1943-04-09",
+    "ip": "26.8.82.151",
+    "foo": "bar",
+    "profile": {
+        "about": "Time example when color determine environmental.\nMeasure worry above similar Democrat conference. Yeah nothing citizen. Now than common serious majority know range source.",
+        "bio": "Couple every truth discuss identify wall for plant. Quickly southern take sort choose responsibility.\nRemember success any edge building. Plant boy population any by. Blood make generation board."
+    },
+    "currency": [
+        "PAB",
+        "Panamanian balboa"
+    ]
+}
