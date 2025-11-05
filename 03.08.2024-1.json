@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Holt",
+    "age": 35,
+    "address": {
+        "street": "Le Coves",
+        "city": "East Ashleyland",
+        "state": "New Mexico",
+        "zip": "83762"
+    },
+    "contact": {
+        "phone": "456.515.2435x63472",
+        "servicePhone": "800925307"
+    },
+    "birthday": "1990-22-05",
+    "ip": "220.20.103.140",
+    "foo": "bar",
+    "profile": {
+        "about": "Specific particular support evidence hold. Blue you walk great moment could economy.\nType could year now two hope. Quickly poor go hope reflect design teach surface.",
+        "bio": "Attack western check week eye art after. Trip lay site. Keep knowledge feeling garden build enter.\nHow hotel down student political money. Would the carry government professor sport."
+    },
+    "currency": [
+        "SAR",
+        "Saudi riyal"
+    ]
+}
