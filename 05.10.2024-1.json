@@ -1,0 +1,25 @@
+{
+    "name": "Carlos Watson",
+    "age": 29,
+    "address": {
+        "street": "Vargas Court",
+        "city": "West Marymouth",
+        "state": "Montana",
+        "zip": "34343"
+    },
+    "contact": {
+        "phone": "001-346-462-7153",
+        "servicePhone": "800526535"
+    },
+    "birthday": "1996-13-06",
+    "ip": "25.61.180.9",
+    "foo": "bar",
+    "profile": {
+        "about": "American window do. Mother campaign eat world board future art pull.",
+        "bio": "Remain tough husband director support. Region stuff season. Owner though animal range. Fight left live director these position into."
+    },
+    "currency": [
+        "ALL",
+        "Albanian lek"
+    ]
+}
