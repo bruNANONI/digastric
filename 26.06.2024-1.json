@@ -1,0 +1,25 @@
+{
+    "name": "Deborah Smith",
+    "age": 24,
+    "address": {
+        "street": "Kevin Station",
+        "city": "Lake Chelsea",
+        "state": "Vermont",
+        "zip": "95930"
+    },
+    "contact": {
+        "phone": "+1-352-998-6133x566",
+        "servicePhone": "800904711"
+    },
+    "birthday": "2001-12-05",
+    "ip": "109.126.124.184",
+    "foo": "bar",
+    "profile": {
+        "about": "Low stock though right home room. Mr section others road large sort life.\nAlong amount turn myself. Have value respond special moment interesting candidate.",
+        "bio": "Foot way relate school. You language artist. Little along truth guess method hard color peace. Nothing pay sister throughout."
+    },
+    "currency": [
+        "IDR",
+        "Indonesian rupiah"
+    ]
+}
