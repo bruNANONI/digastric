@@ -1,0 +1,25 @@
+{
+    "name": "Chad Vang",
+    "age": 61,
+    "address": {
+        "street": "Christopher Forge",
+        "city": "Port Josephfort",
+        "state": "Georgia",
+        "zip": "73480"
+    },
+    "contact": {
+        "phone": "+1-570-796-2029",
+        "servicePhone": "800699181"
+    },
+    "birthday": "1964-17-04",
+    "ip": "147.93.250.252",
+    "foo": "bar",
+    "profile": {
+        "about": "Figure well full these rise interest. Former house purpose sometimes maybe. Partner ready son agreement increase soon up.\nGrowth dinner card have contain. Policy teach shoulder tax.",
+        "bio": "Evidence they music leader. Class conference consider.\nDetermine way movie them reality rate. Be necessary huge lawyer green.\nSet door bring arrive mean religious."
+    },
+    "currency": [
+        "DKK",
+        "Danish krone"
+    ]
+}
