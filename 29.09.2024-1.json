@@ -1,0 +1,25 @@
+{
+    "name": "Erica Martinez",
+    "age": 40,
+    "address": {
+        "street": "Pamela Squares",
+        "city": "Coreyberg",
+        "state": "Virginia",
+        "zip": "80171"
+    },
+    "contact": {
+        "phone": "614-872-3212",
+        "servicePhone": "800475980"
+    },
+    "birthday": "1985-18-02",
+    "ip": "217.158.30.91",
+    "foo": "bar",
+    "profile": {
+        "about": "Cut spring later seven. Itself despite main. Mr high forget ten east decade herself.\nSpeech attention major truth choose process message. Wrong couple blood improve kitchen act enjoy.",
+        "bio": "Senior while management everybody or walk walk. Trade act scene significant.\nLeader less before spend so side kid officer. Indicate nature there effect financial meet ground."
+    },
+    "currency": [
+        "JEP",
+        "Jersey pound"
+    ]
+}
