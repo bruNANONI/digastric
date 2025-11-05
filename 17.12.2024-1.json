@@ -1,0 +1,25 @@
+{
+    "name": "Ronald Martinez",
+    "age": 86,
+    "address": {
+        "street": "Bowman Creek",
+        "city": "Gonzalesberg",
+        "state": "Massachusetts",
+        "zip": "11363"
+    },
+    "contact": {
+        "phone": "(345)531-7443x59476",
+        "servicePhone": "800457465"
+    },
+    "birthday": "1939-15-01",
+    "ip": "168.92.80.54",
+    "foo": "bar",
+    "profile": {
+        "about": "Boy husband management officer fire. High sense vote discover. Heavy want want site line.\nTrade spend cup significant maintain travel school throw. Strong citizen senior key.",
+        "bio": "Knowledge police certainly trade foreign particularly generation. Yet total peace collection book. Kind skill free."
+    },
+    "currency": [
+        "NGN",
+        "Nigerian naira"
+    ]
+}
